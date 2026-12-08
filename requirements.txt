@@ -1,0 +1,6 @@
+pandas>=2.0
+networkx>=3.0
+openpyxl>=3.1
+pytest>=7
+playwright>=1.40  # solo para tests/e2e_app.py
+# opcional: fastapi, uvicorn (api_fastapi.py)

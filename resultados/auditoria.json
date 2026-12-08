@@ -1,0 +1,187 @@
+{
+ "validaciones": [
+  {
+   "control": "Líneas = 75.882",
+   "ok": true,
+   "detalle": "75882"
+  },
+  {
+   "control": "Pedidos = 16.198",
+   "ok": true,
+   "detalle": "16198"
+  },
+  {
+   "control": "linea_id único",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Columnas originales sin alterar en el fichero enriquecido",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Maestro: 1.800 SKU únicos",
+   "ok": true,
+   "detalle": "1800"
+  },
+  {
+   "control": "Maestro enriquecido = maestro original (SKU y UB-SIM)",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Todas las líneas tienen SKU del maestro",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Ubicación de cada línea = ubicación del SKU en el maestro",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Correspondencia: 720 UB-SIM únicas",
+   "ok": true,
+   "detalle": "720"
+  },
+  {
+   "control": "Correspondencia: 720 huecos geométricos sin duplicados",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Correspondencia = maestro de ubicaciones",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Ubicación geométrica de cada línea coherente con la correspondencia",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Todos los huecos existen en la geometría del HTML",
+   "ok": true,
+   "detalle": "[]"
+  },
+  {
+   "control": "Coordenadas de acceso y nivel coinciden con la geometría",
+   "ok": true,
+   "detalle": "0"
+  },
+  {
+   "control": "Todos los módulos asignados existen",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Fechas: pedido ≤ inicio ≤ fin ≤ albarán",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Periodo 2026-07-01 a 2026-10-31",
+   "ok": true,
+   "detalle": "2026-07-01 → 2026-10-30"
+  },
+  {
+   "control": "Unidades pedidas ≥ 1",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "0 ≤ unidades servidas ≤ pedidas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Cabecera de pedido constante en todas sus líneas",
+   "ok": true,
+   "detalle": ""
+  },
+  {
+   "control": "Capacidad, peso y compatibilidad química: sin datos (se mostrará «No disponible»)",
+   "ok": true,
+   "detalle": ""
+  }
+ ],
+ "grafo": {
+  "version": "mapa-v1.0-rec1",
+  "nodos": 7332,
+  "aristas": 26619,
+  "html_nodos": 7252,
+  "html_aristas": 26380,
+  "modulos_alcanzables": 221,
+  "modulos": 221,
+  "coinciden_distancia_html": 215,
+  "desviaciones": [
+   {
+    "modulo": "M-01",
+    "dist_html": 87.613,
+    "dist_grafo": 87.32
+   },
+   {
+    "modulo": "M-02",
+    "dist_html": 90.113,
+    "dist_grafo": 89.82
+   },
+   {
+    "modulo": "M-03",
+    "dist_html": 92.113,
+    "dist_grafo": 91.82
+   },
+   {
+    "modulo": "N-01",
+    "dist_html": 85.491,
+    "dist_grafo": 85.198
+   },
+   {
+    "modulo": "N-02",
+    "dist_html": 88.491,
+    "dist_grafo": 88.198
+   },
+   {
+    "modulo": "N-03",
+    "dist_html": 91.491,
+    "dist_grafo": 91.198
+   }
+  ],
+  "resolucion_m": 0.5,
+  "margen_estanteria_m": 0.1,
+  "zonas_no_transitables": [
+   "CO",
+   "RE",
+   "SE",
+   "NO"
+  ],
+  "muros": [
+   {
+    "id": "MURO-NAVE-ANEXO-N",
+    "x0": 60.66,
+    "x1": 61.0,
+    "z0": -1.0,
+    "z1": 9.34
+   },
+   {
+    "id": "MURO-NAVE-ANEXO-S",
+    "x0": 60.66,
+    "x1": 61.0,
+    "z0": 14.43,
+    "z1": 40.0
+   }
+  ],
+  "t_matriz_s": 1.858
+ },
+ "sha256_originales": {
+  "Resultados_simulacion_Darlim.csv": "c9cfae7c337bf6c06e82b436a8aed70897c3e71d6f4954ed8566baeaf2f9093d",
+  "correspondencia_ubicaciones.csv": "3ec40114a8fc5a5499e64496cae5c423408657465e1c5d6d94ba4cf3423aafa9",
+  "geometria_extraida_del_html.json": "b2e5ecb657f71c21d64abd94f3dc4be33eca091990f32617b48a124127803e09",
+  "libro_mapeo_Darlim.xlsx": "a255e26071697c2b1bd3ac4d5a5be2d9ec3494267e5d36703eee540455f46fa2",
+  "maestro_articulos_con_geometria.csv": "52291a016fb13b06a867cb907a51fb2a5749c2fbd5428218880c5f951cebf5f3",
+  "maestro_articulos_sintetico_original.csv": "a5a525acdf3dabb0ed91ee1e9d0bace3f25097dcba3d31b0542117028195b2e0",
+  "maestro_ubicaciones_geometricas.csv": "0cd340a8de11a6d199f5f064edbc16b87f68355c89e0c45994a496748c1ce033",
+  "pedidos_lineas_con_ubicacion_geometrica.csv": "cb190a581bd866c0f9f497e88d49b11702b4b811b1d4389c06702f1fd759bbb2",
+  "pedidos_lineas_sinteticos_2026_Jul_Oct_original.csv": "b51e5dca25c015a1e786bc3934f0902ff0e74e843285949f8cfbe237543af7b7"
+ }
+}
